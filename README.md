@@ -40,6 +40,8 @@ There is no server or database, and no data leaves GitHub.
 
 ## How it works
 
+![Architecture diagram: GitHub Actions collects Copilot usage from GitHub APIs, stores it in the repository, and builds the static dashboard published to GitHub Pages](docs/architecture.svg)
+
 ```
  ┌────────────────────────── collect-usage.yml (daily) ──────────────────────────┐
  │ auth:check → for every day not yet in the ledger:                              │

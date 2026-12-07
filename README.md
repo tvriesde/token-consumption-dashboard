@@ -1,6 +1,9 @@
 # Copilot Maturity Dashboard
 
 A white-label, GitHub-styled dashboard that shows **GitHub Copilot token consumption and maturity per team**.
+
+![Copilot Maturity Dashboard in dark mode with synthetic Contoso data, showing the team treemap and the selected team's metrics and maturity level](docs/dashboard-test-data.png)
+
 Everything runs in your own repository:
 
 - **GitHub Actions** collect the data.
